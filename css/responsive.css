@@ -1,0 +1,134 @@
+@media (max-width: 1199.98px) {
+  .builder-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .builder-sidebar {
+    position: static;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --nav-h: 68px;
+  }
+
+  .page-shell {
+    padding-top: calc(var(--nav-h) + 22px);
+  }
+
+  .section {
+    padding: 54px 0;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 34px;
+  }
+
+  .hero-visual {
+    min-height: 440px;
+  }
+
+  .floating-tool.one {
+    top: 42px;
+    left: 12px;
+  }
+
+  .floating-tool.two {
+    right: 10px;
+    bottom: 44px;
+  }
+
+  .resume-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .display-title {
+    font-size: 2.45rem;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .resume-device {
+    padding: 14px;
+  }
+
+  .mock-resume {
+    min-height: 340px;
+  }
+
+  .mock-side {
+    padding: 18px 12px;
+  }
+
+  .mock-main {
+    padding: 20px 14px;
+  }
+
+  .floating-tool {
+    padding: 10px 12px;
+    font-size: 0.84rem;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-head {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-paper {
+    padding: 20px;
+  }
+
+  .template-mini {
+    height: 190px;
+  }
+
+  .toast-stack {
+    left: 14px;
+    right: 14px;
+  }
+
+  .app-toast {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .btn-row {
+    display: grid !important;
+    grid-template-columns: 1fr;
+  }
+
+  .step-track {
+    padding-bottom: 10px;
+  }
+
+  .builder-panel {
+    padding: 18px;
+  }
+
+  .preview-toolbar {
+    align-items: stretch;
+  }
+
+  .preview-toolbar .btn,
+  .preview-toolbar .form-range {
+    width: 100%;
+  }
+
+  .site-footer {
+    text-align: center;
+  }
+}

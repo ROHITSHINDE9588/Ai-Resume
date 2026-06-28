@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ResumeAI | AI Resume Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+  <link href="../css/responsive.css" rel="stylesheet">
+</head>
+<body data-page="home">
+  <div id="siteNavbar"></div>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-animate>
+            <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> AI-powered resume design</span>
+            <h1 class="display-3 display-title mt-4 mb-4">Create Your Professional Resume in Minutes</h1>
+            <p class="lead-muted mb-4">Build polished resumes with guided sections, live previews, premium templates, and smart frontend interactions that make the process feel fast and focused.</p>
+            <div class="typing-effect mb-4">AI refining your professional story</div>
+            <div class="d-flex gap-3 btn-row">
+              <a class="btn btn-primary btn-lg px-4" href="builder.html"><i class="fa-solid fa-pen-to-square me-2"></i>Build Resume</a>
+              <a class="btn btn-outline-primary btn-lg px-4" href="templates.html"><i class="fa-solid fa-table-cells-large me-2"></i>View Templates</a>
+            </div>
+            <div class="row g-3 mt-4">
+              <div class="col-4"><strong class="d-block fs-3" data-count="120">0</strong><span class="text-muted">Layouts</span></div>
+              <div class="col-4"><strong class="d-block fs-3" data-count="98">0</strong><span class="text-muted">ATS score</span></div>
+              <div class="col-4"><strong class="d-block fs-3" data-count="24">0</strong><span class="text-muted">Exports</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual" data-animate>
+              <div class="ai-orbit">
+                <div class="resume-device">
+                  <div class="resume-device-top"><span></span><span></span><span></span></div>
+                  <div class="mock-resume">
+                    <div class="mock-side">
+                      <div class="mock-avatar"></div>
+                      <div class="mock-line"></div>
+                      <div class="mock-line short"></div>
+                      <div class="mock-line medium"></div>
+                    </div>
+                    <div class="mock-main">
+                      <div class="mock-line blue"></div>
+                      <div class="mock-line dark"></div>
+                      <div class="mock-line dark short"></div>
+                      <div class="my-4">
+                        <div class="mock-line dark"></div>
+                        <div class="mock-line dark medium"></div>
+                        <div class="mock-line dark short"></div>
+                      </div>
+                      <div class="chip-row">
+                        <span class="soft-chip">React</span>
+                        <span class="soft-chip">UX</span>
+                        <span class="soft-chip">Node</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="floating-tool one"><i class="fa-solid fa-brain text-primary"></i><strong>AI Summary</strong></div>
+              <div class="floating-tool two"><i class="fa-solid fa-file-pdf text-primary"></i><strong>PDF Ready</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-5" data-animate>
+          <span class="eyebrow">Features</span>
+          <h2 class="display-title h1 mt-3">Everything a modern resume workflow needs</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-animate><div class="feature-card p-4 h-100"><div class="icon-box mb-3"><i class="fa-solid fa-bolt"></i></div><h5>Live Preview</h5><p class="text-muted mb-0">See every section update instantly while you type.</p></div></div>
+          <div class="col-md-6 col-lg-3" data-animate><div class="feature-card p-4 h-100"><div class="icon-box mb-3"><i class="fa-solid fa-layer-group"></i></div><h5>Templates</h5><p class="text-muted mb-0">Switch between professional styles for every career stage.</p></div></div>
+          <div class="col-md-6 col-lg-3" data-animate><div class="feature-card p-4 h-100"><div class="icon-box mb-3"><i class="fa-solid fa-list-check"></i></div><h5>Guided Steps</h5><p class="text-muted mb-0">Progress bars, validation, and organized multi-step input.</p></div></div>
+          <div class="col-md-6 col-lg-3" data-animate><div class="feature-card p-4 h-100"><div class="icon-box mb-3"><i class="fa-solid fa-cloud-arrow-up"></i></div><h5>Autosave UI</h5><p class="text-muted mb-0">A realistic autosave indicator keeps the workflow grounded.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4" data-animate>
+          <div>
+            <span class="eyebrow">Templates</span>
+            <h2 class="display-title h1 mt-3 mb-0">Preview premium resume styles</h2>
+          </div>
+          <a class="btn btn-outline-primary" href="templates.html">Browse all</a>
+        </div>
+        <div class="row g-4" id="templatesGrid" data-limit="6"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4" data-animate><div class="glass-card p-4 h-100"><p class="mb-4">"The preview made it easy to tune my resume before applying. It feels like a real product."</p><strong>Priya S.</strong><div class="text-muted">Product Designer</div></div></div>
+          <div class="col-lg-4" data-animate><div class="glass-card p-4 h-100"><p class="mb-4">"The ATS template helped me clean up years of old formatting in a few minutes."</p><strong>Daniel R.</strong><div class="text-muted">Operations Lead</div></div></div>
+          <div class="col-lg-4" data-animate><div class="glass-card p-4 h-100"><p class="mb-4">"The builder flow is calm, fast, and much better than editing a document from scratch."</p><strong>Mei L.</strong><div class="text-muted">Software Engineer</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container container-narrow">
+        <div class="text-center mb-4" data-animate>
+          <span class="eyebrow">FAQ</span>
+          <h2 class="display-title h1 mt-3">Questions candidates ask</h2>
+        </div>
+        <div class="d-grid gap-3">
+          <div class="faq-item glass-card p-2" data-animate><button class="faq-button" type="button">Is this connected to a backend?</button><div class="faq-answer">No. This is a frontend-only demo with simulated saves, downloads, and AI actions.</div></div>
+          <div class="faq-item glass-card p-2" data-animate><button class="faq-button" type="button">Can I switch templates?</button><div class="faq-answer">Yes. Template selection is simulated with local UI state and visual previews.</div></div>
+          <div class="faq-item glass-card p-2" data-animate><button class="faq-button" type="button">Does it work on mobile?</button><div class="faq-answer">The layout adapts for desktop, tablet, and mobile screens.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/templates.js"></script>
+</body>
+</html>
